@@ -21,7 +21,7 @@ To run the backend:
 CLIENT_ID="..."
 CLIENT_SECRET="..."
 ```
-For security reasons, users must be added to the MusicAPI dashboard before they can authenticate in yodel.
+IMPORTANT: For security reasons, users must be added to the MusicAPI dashboard before they can authenticate in yodel.
 
 To start the server, navigate to the backend folder and run 
 ```
